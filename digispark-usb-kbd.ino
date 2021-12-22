@@ -1,3 +1,4 @@
+
 /* This program is for the Digispark (ATTiny85 MCU) USB board.
  * 
  * This acts like a USB keyboard and presses ENTER whenever P0 is pulled to GND.
@@ -19,6 +20,7 @@ void setup() {
   digitalWrite(PIN_LED, HIGH);
   pinMode(PIN_BUTTON, INPUT);
   digitalWrite(PIN_BUTTON, HIGH);   // enable weak pullup
+  DigiKeyboard.sendKeyStroke(0);    // Send an initial keystroke to force it to enumerate as HID
 }
 
 

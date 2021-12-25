@@ -29,3 +29,6 @@ to begin programming the board.
 
 1. There is a 5 second delay when the Digispark board is first attached. The bootloader
 waits for any programming. After 5 seconds it will run the user program.
+
+1. I added a 2.2k resistor to pull pin P0 to 5V. Without this resistor, it only has
+the weak pullup of the MCU and may false trigger from random electrical noise.

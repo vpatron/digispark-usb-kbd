@@ -22,8 +22,9 @@ Once finished, in the *Tools* menu choose *Digispark (Default 16.5 MHz)*.
 
 ## Program
 
-Copy the program. Build and upload the program and then attach the Digispark board
-to begin programming the board.
+Double-click the *digispark-usb-kbd.ino* program to bring up the Arduino IDE.
+Build and upload the program and then attach the Digispark board to begin 
+programming the board.
 
 ## Notes
 

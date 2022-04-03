@@ -51,6 +51,11 @@ void loop() {
   // prevent missing the first character after a delay:
   DigiKeyboard.sendKeyStroke(0);
   
+  /**
   // Println("") will send just an ENTER.
   DigiKeyboard.println("");
+  **/
+  
+  // Send Ctrl-M
+  DigiKeyboard.sendKeyStroke(KEY_M, MOD_CONTROL_LEFT | MOD_ALT_LEFT);
 }

@@ -33,3 +33,6 @@ waits for any programming. After 5 seconds it will run the user program.
 
 1. I added a 2.2k resistor to pull pin P0 to 5V. Without this resistor, it only has
 the weak pullup of the MCU and may false trigger from random electrical noise.
+
+1. Unfortunately, this board does not re-enumerate itself when the PC reboots. You have
+to unplug and re-insert the USB cable at each boot.
